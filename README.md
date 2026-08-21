@@ -1,3 +1,5 @@
+
+
 # VS Code & Claude Development Setup (2025)
 
 Complete configuration for Python, Node.js, React, and TypeScript development with VS Code, Claude Desktop, and Claude Code.
@@ -364,6 +366,8 @@ Containerized development environment with Python, Node.js, and optional service
 | 5173 | Vite |
 | 8000 | Django / FastAPI |
 | 8080 | Generic web server |
+
+**With `devcontainer-compose.json`, `5432` (PostgreSQL) and `6379` (Redis) are also forwarded.**
 
 ---
 
